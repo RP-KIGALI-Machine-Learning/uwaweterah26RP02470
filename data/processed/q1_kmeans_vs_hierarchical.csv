@@ -1,0 +1,4 @@
+,K-Means,Hierarchical (Ward)
+Silhouette (↑),0.537,0.538
+Calinski-Harabasz (↑),567.303,566.071
+Davies-Bouldin (↓),0.766,0.767
